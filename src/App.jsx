@@ -158,7 +158,7 @@ function StorySelect({ onSelect }) {
                 className="rounded-2xl bg-stone-700 hover:bg-stone-600 px-4 py-2"
                 onClick={() => onSelect(story.id)}
               >
-                Iniciar historia
+                Iniciar historia nueva
               </button>
             </div>
           ))}
